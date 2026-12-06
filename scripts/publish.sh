@@ -35,7 +35,7 @@
 # publication, and the package must contain no module of its own named access_gate. deployments.json is
 # written only after both pass.
 #
-# Env: GAS_BUDGET (default 200000000).
+# Env: GAS_BUDGET (default 3000000000: a ceiling; a package publish costs about 1 SUI on Sui 1.85).
 # -----------------------------------------------------------------------------
 set -euo pipefail
 
@@ -56,7 +56,7 @@ for _arg in "${@:2}"; do
     *) log "ERROR: unknown argument '${_arg}'."; exit 1 ;;
   esac
 done
-GAS_BUDGET="${GAS_BUDGET:-200000000}"
+GAS_BUDGET="${GAS_BUDGET:-3000000000}"
 ENV_FILE="$PKG_DIR/.env.${NETWORK}"
 command -v jq >/dev/null || { log "ERROR: jq is required"; exit 1; }
 

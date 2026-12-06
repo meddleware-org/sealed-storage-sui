@@ -9,7 +9,7 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- CI and the documentation move to Sui CLI 1.85.2 (`config/toolchain.env` in the workspace is the one source), and CI also builds against the mainnet framework (`--build-env mainnet`). `Move.lock` gains the mainnet framework pins. No source change: 41 tests, coverage 100%.
+- CI and the documentation move to Sui CLI 1.85.2 (`config/toolchain.env` in the workspace is the one source), and CI also builds against the mainnet framework (`--build-env mainnet`). `Move.lock` gains the mainnet framework pins. `scripts/publish.sh` default gas budget is 3 SUI (a package publish costs about 1 SUI of computation on Sui 1.85; 0.2 SUI ran out). No source change: 41 tests, coverage 100%.
 
 ## [0.0.13] - 2026-11-27
 

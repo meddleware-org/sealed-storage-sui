@@ -5,6 +5,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.0.14] - 2026-12-06
+
+### Changed
+
+- CI and the documentation move to Sui CLI 1.85.2 (`config/toolchain.env` in the workspace is the one source), and CI also builds against the mainnet framework (`--build-env mainnet`). `Move.lock` gains the mainnet framework pins. No source change: 41 tests, coverage 100%.
+
 ## [0.0.13] - 2026-11-27
 
 ### Changed

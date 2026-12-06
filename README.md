@@ -79,7 +79,7 @@ sui move test --build-env testnet   # 41 unit tests (config + nft_gate + timeloc
 
 ### Development
 
-The checks CI runs on every push (`.github/workflows/move-ci.yml`), with the Sui CLI pinned to 1.81.0 there:
+The checks CI runs on every push (`.github/workflows/move-ci.yml`), with the Sui CLI pinned to 1.85.2 there:
 
 ```bash
 sui move build --build-env testnet --lint --warnings-are-errors   # the build, with the Move linter on; a warning fails it

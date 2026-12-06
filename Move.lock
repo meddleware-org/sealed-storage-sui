@@ -4,6 +4,30 @@
 [move]
 version = 4
 
+[pinned.mainnet.MoveStdlib]
+source = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/move-stdlib", rev = "cbf2866c044d68c65e9f21cf8c1099797c5b27ac" }
+use_environment = "mainnet"
+manifest_digest = "C4FE4C91DE74CBF223B2E380AE40F592177D21870DC2D7EB6227D2D694E05363"
+deps = {}
+
+[pinned.mainnet.Sui]
+source = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/sui-framework", rev = "cbf2866c044d68c65e9f21cf8c1099797c5b27ac" }
+use_environment = "mainnet"
+manifest_digest = "CD547CB1ACCE0880C835DAED2D8FFCB91D56C833AE5240D3AA5B918398263195"
+deps = { MoveStdlib = "MoveStdlib" }
+
+[pinned.mainnet.access_gate]
+source = { git = "https://github.com/meddleware-org/access-gate-sui.git", subdir = ".", rev = "790695489fc4a7055cb31ce455c670af28f8f3c8" }
+use_environment = "mainnet"
+manifest_digest = "E41BBD67BE8940D26C79D78B028477EF5B33BA217A1282C78ACB344CF8A5ECF6"
+deps = { std = "MoveStdlib", sui = "Sui" }
+
+[pinned.mainnet.sealed_storage]
+source = { root = true }
+use_environment = "mainnet"
+manifest_digest = "56C13230F17CA7C5524F25A847D81136B47DEE6EF864A64B7BA9FA860E17089A"
+deps = { access_gate = "access_gate", std = "MoveStdlib", sui = "Sui" }
+
 [pinned.testnet.MoveStdlib]
 source = { git = "https://github.com/MystenLabs/sui.git", subdir = "crates/sui-framework/packages/move-stdlib", rev = "83f11dc85d5695a57894329b005b78d75f9bb059" }
 use_environment = "testnet"

@@ -9,8 +9,8 @@ name = "sealed_storage"
 version = "0.0.8"
 # The licence, as everywhere in this project.
 license = "0BSD"
-# No `published-at`: the testnet publication (version-gated, linking access_gate 0xd7ddaa94…88c9) is
-# recorded in Published.toml (Sui >= 1.80). Superseded: 0x61c4aa… (linked access_gate 0xa55789…),
+# No `published-at`: the testnet publication (version-gated, linking access_gate 0xde8318d6…2b93) is
+# recorded in Published.toml (Sui >= 1.80). Superseded: 0x0c8f7349… (linked access_gate 0xd7ddaa94…), 0x61c4aa… (linked access_gate 0xa55789…),
 # 0x42cc181f…d612 (linked 0x1a81ca…) and 0x9f0563bf…231e (linked 0x0bedd0…). 0x67520f80…88d3 is a broken stray that bundles
 # its own access_gate (UpgradeCap burned; audit F8).
 
@@ -22,8 +22,8 @@ license = "0BSD"
 # here (Sui CLI >= 1.80 rejects a duplicate). The rev is pinned to an immutable COMMIT SHA (never a
 # mutable tag — `v0.0.1` has already been moved).
 #
-# 7906954 is the access-gate commit that records the testnet publication 0xd7ddaa94… (Published.toml)
-# this package was published against; Move.lock pins the same commit.
+# 2c1e939 is the access-gate commit that records the testnet publication 0xde8318d6… (Published.toml, the v0.0.16 layout,
+# 2026-12-11) this package was published against; Move.lock pins the same commit.
 [dependencies]
-access_gate = { git = "https://github.com/meddleware-org/access-gate-sui.git", rev = "790695489fc4a7055cb31ce455c670af28f8f3c8" }
+access_gate = { git = "https://github.com/meddleware-org/access-gate-sui.git", rev = "2c1e93938f71dd4560596d06dff3c30bf882129e" }
 
